@@ -1,0 +1,81 @@
+.topobarra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+.topobarra .spacer {
+    flex: 1;
+}
+
+.produto-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.Produto {
+    flex-shrink: 0;
+}
+
+.produtoinfo {
+    flex: 1;
+    max-width: 500px;
+}
+
+#butaomenu {
+    background-color: white;
+    border: white;
+    font-size: 40px;
+    font-family: Verdana;
+    cursor:pointer;
+}
+
+#butaoLOGO{
+    background-color: white;
+    border: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+}
+.titulo-menu, .subtitulo-menu {
+    text-align: center;
+    font-family: Verdana;
+    font-size: 35px;
+}
+.espaco {
+    background-color: white;
+    border: white;
+    font-family: Verdana;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    border: none;
+    margin: 0 auto;
+    padding: 50px;
+    font-size: 20px;
+    cursor:pointer; 
+    
+}
+.butaoadicionarproduto {
+    background-color: white;
+    font-family: Verdana;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 30px;
+    font-size: 20px;
+    cursor:pointer; 
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+.butaoadicionarproduto:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}

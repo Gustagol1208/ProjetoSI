@@ -1,0 +1,112 @@
+.topobarra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 15px;
+}
+
+.topobarra .spacer {
+    flex: 1;
+}
+
+.produto-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.Produto {
+    flex-shrink: 0;
+}
+
+.produtoinfo {
+    flex: 1;
+    max-width: 500px;
+}
+
+#butaomenu {
+    background-color: white;
+    border: white;
+    font-size: 40px;
+    font-family: Verdana;
+    cursor:pointer;
+}
+
+#butaoLOGO{
+    background-color: white;
+    border: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+}
+
+#butaoLDD{
+    background-color: white;
+    border: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+#butaoLDD:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+#butaoLogin{
+    background-color: white;
+    border: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+#butaoLogin:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+#butaoREG{
+    background-color: white;
+    border: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+#butaoREG:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+h1 {
+    text-align: center;
+    font-family: Verdana;
+}
+h2{
+    font-size: 30px;
+    text-align: center;
+    font-family: Verdana;
+}
+
+p{
+
+    font-family: Verdana;
+    font-size: 60px;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.descricao{
+    font-family: Verdana;
+    font-size: 25px;
+    text-align: center;
+}
+.Produto{
+    margin-top: 150px;
+}

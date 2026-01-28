@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+    font-family: Verdana;
+}
+
+.topobarra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 15px;
+}
+
+.topobarra .spacer {
+    flex: 1;
+}
+
+.barradepesquisa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px 0px 20px;
+    gap: 20px;
+}
+
+.categorias {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    flex-wrap: wrap;
+}
+
+#butaomenu {
+    background-color: white;
+    border: white;
+    font-size: 40px;
+    font-family: Verdana;
+    cursor:pointer;
+}
+#butaoLOGO{
+    background-color: white;
+    border: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+
+}
+#butaoLDD{
+    background-color: white;
+    border: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+#butaoLDD:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+#butaoLogin{
+    background-color: white;
+    border: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+#butaoLogin:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+#butaoREG{
+    background-color: white;
+    border: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+        
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+#butaoREG:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+#barraPesquisa{
+    width: 500px;
+    height: 40px;
+    font-size: 16px;
+    font-family: Verdana;
+}
+#butaoPRO{
+    background-color: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+#butaoPRO:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+#butaoH{
+    background-color: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+#butaoH:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+#butaoM{
+    background-color: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+#butaoM:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+#butaoC{
+    background-color: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+#butaoC:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+#butaoD{
+    background-color: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+#butaoD:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+#butao_BestSellers{
+    background-color: white;
+    border: white;
+    font-size: 50px;
+    font-family: Verdana;
+    font-weight: bold;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+#butao_BestSellers:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+.butao_bestsellers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+.Marcasbestsellers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    flex-wrap: wrap;
+}
+#Nike, #Adidas, #The\ North\ Face, #Puma, #Fils {
+    background-color: white;
+    border: white;
+    font-size: 20px;
+    font-family: Verdana;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+#Nike:hover, #Adidas:hover, #The\ North\ Face:hover, #Puma:hover, #Fils:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+.titulomarcas{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.produtodasemana {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    margin: 0 auto;
+}
+.produtodasemana {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 22px;
+    flex-wrap: wrap;
+}
+p {
+    padding: 20px;
+    font-family: Verdana;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+.titulo-equipa {
+    text-align: center;
+    font-family: Verdana;
+    margin-top: 80px;
+    font-size: 50px;
+}
+.Equipa{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.membro-equipa1, .membro-equipa2 {
+    text-align: center;
+    font-family: Verdana;
+    font-size: 20px;
+    padding: 50px;
+}
+.gustavo, .chico {
+    padding: 15px;
+}
